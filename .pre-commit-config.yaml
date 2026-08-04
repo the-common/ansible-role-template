@@ -79,6 +79,6 @@ repos:
           )$
 
   - repo: https://github.com/ansible/ansible-lint
-    rev: v25.12.1
+    rev: v26.6.0
     hooks:
       - id: ansible-lint
