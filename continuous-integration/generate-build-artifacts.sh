@@ -11,6 +11,7 @@ if ! shopt -s nullglob; then
     printf \
         'Unable to set the nullglob shell option.\n' \
         1>&2
+    exit 1
 fi
 
 required_commands=(
