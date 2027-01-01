@@ -13,7 +13,7 @@ services:
   test-environment:
     container_name: project-name-test
     hostname: project-name-test
-    image: debian:forky
+    image: ubuntu:24.04
     volumes:
       - type: bind
         source: ./
