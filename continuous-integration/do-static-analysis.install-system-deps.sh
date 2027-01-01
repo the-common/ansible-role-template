@@ -120,6 +120,10 @@ runtime_dependency_pkgs=(
 
     git
 
+    # Required by pre-commit's nodeenv-downloaded Node.js runtime
+    # (e.g., for markdownlint-cli)
+    libatomic1
+
     python3-minimal
     python3-pip
     python3-venv
